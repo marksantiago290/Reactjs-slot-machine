@@ -1,12 +1,6 @@
 {
     "name": "react-slot-machine",
     "version": "1.0.0",
-    "author": {
-        "name": "Obada Qawwas",
-        "email": "info@onyxdev.net",
-        "url": "https://onyxdev.net"
-    },
-    "homepage": "https://onyxdev.net/files/battlefield/react/react-slot-machine/",
     "private": true,
     "dependencies": {
         "node-sass": "^5.0.0",
